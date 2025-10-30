@@ -55,7 +55,7 @@
   	
   <properties>
     		
-    <java.version>17</java.version>
+    <java.version>21</java.version>
     	
   </properties>
   	
@@ -73,7 +73,7 @@
       			
       <groupId>org.springframework.boot</groupId>
       			
-      <artifactId>spring-boot-starter-security</artifactId>
+      <artifactId>spring-boot-starter-oauth2-client</artifactId>
       		
     </dependency>
     		
@@ -111,11 +111,11 @@
     		
     <dependency>
       			
-      <groupId>org.projectlombok</groupId>
+      <groupId>org.postgresql</groupId>
       			
-      <artifactId>lombok</artifactId>
+      <artifactId>postgresql</artifactId>
       			
-      <optional>true</optional>
+      <scope>runtime</scope>
       		
     </dependency>
     		
@@ -163,49 +163,9 @@
       			
       <plugin>
         				
-        <groupId>org.apache.maven.plugins</groupId>
-        				
-        <artifactId>maven-compiler-plugin</artifactId>
-        				
-        <configuration>
-          					
-          <annotationProcessorPaths>
-            						
-            <path>
-              							
-              <groupId>org.projectlombok</groupId>
-              							
-              <artifactId>lombok</artifactId>
-              						
-            </path>
-            					
-          </annotationProcessorPaths>
-          				
-        </configuration>
-        			
-      </plugin>
-      			
-      <plugin>
-        				
         <groupId>org.springframework.boot</groupId>
         				
         <artifactId>spring-boot-maven-plugin</artifactId>
-        				
-        <configuration>
-          					
-          <excludes>
-            						
-            <exclude>
-              							
-              <groupId>org.projectlombok</groupId>
-              							
-              <artifactId>lombok</artifactId>
-              						
-            </exclude>
-            					
-          </excludes>
-          				
-        </configuration>
         			
       </plugin>
       		
